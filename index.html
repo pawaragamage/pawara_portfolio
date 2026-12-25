@@ -1591,7 +1591,7 @@
                 e.preventDefault();
                 
                 const targetId = this.getAttribute('href');
-                const targetElement = targetId.length > 1 ? document.querySelector(targetId) : null;
+                const targetElement = (targetId && targetId.length > 1) ? document.querySelector(targetId) : null;
                 
                 if (targetElement) {
                     // Close mobile menu if open
@@ -2037,7 +2037,7 @@
                     "P10 (5).JPG",
                     "P10 (1).jpeg"
                 ]
-            },,
+            },
             {
                 id: "dpl-glove",
                 title: "Automatic Glove Dressing Machine",
@@ -2095,7 +2095,7 @@
         // Function to open modal with project data
         function openProjectModal(projectId) {
             // Find the project data
-            const project = projectsData.find(p => p.id === projectId);
+            const project = projectsData.find(p => p && p.id === projectId);
             
             if (!project) return;
             
