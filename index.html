@@ -387,6 +387,15 @@
         .project-card:hover .project-img img {
             transform: scale(1.1);
         }
+        .project-card[data-project="project2"] .project-img {
+            background: white;
+        }
+        .project-card[data-project="project2"] .project-img img {
+            object-fit: contain;
+        }
+        .project-card[data-project="project2"]:hover .project-img img {
+            transform: none;
+        }
         
         .project-content {
             padding: 20px;
